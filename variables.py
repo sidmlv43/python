@@ -53,6 +53,18 @@ print(p * q)  # This will multiply the numbers
 print(p / q)  # This will divide the numbers
 print(p - q)  # This will subtract the numbers
 
+
+# handling multiple inputs
+a, b = input("Enter two numbers separated by a ',': ").split(',')
+a = int(a)
+b = int(b)
+
+print(a + b)  # This will add the numbers
+
+# handling multiple inputs with inline type casting
+c, d = map(int, input("Enter two numbers separated by a ',': ").split(','))
+print(c + d)  # This will add the numbers
+
 # handling decimal numbers
 r = float(input("Enter a decimal number: "))
 s = float(input("Enter another decimal number: "))
