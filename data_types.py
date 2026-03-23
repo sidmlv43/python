@@ -180,7 +180,7 @@ my_list = [1, 2, 3, 4, 5]
 print(my_list[0:3])  # This will print [1, 2,   3]
 print(my_list[2:])  # This will print [3, 4, 5]
 print(my_list[:3])  # This will print [1, 2, 3]
-print(my_list[:])  # This will print [1, 2,
+print(my_list[:])  # This will print [1, 2, 3, 4, 5]
 
 # reversing a list using slicing
 print(my_list[::-1])  # This will print [5, 4, 3, 2, 1]
